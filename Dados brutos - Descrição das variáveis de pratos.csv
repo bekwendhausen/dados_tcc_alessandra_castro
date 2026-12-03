@@ -1,0 +1,10 @@
+Nome da variável,Significado,Valores
+cod_rest,Código do restaurante que contém o prato,"Numérico, de 1 a 100"
+nome_item,"Nome do item, tal qual escrito no iFood","Alfanumérico, 'não especificado' para vazio"
+aba,Nome da aba em que o item se localizava no iFood,"Alfanumérico, 'não especificado' para vazio"
+unidade,Unidade/ quantidade oferecida,"Numérico, '0' para não especificado ou vazio"
+preco,"Preço do item, em reais","Numérico, formato 'X,XX', 'XX,XX', 'XXX,XX', '0,00' para não possui"
+desc,"Descrição textual/ observações do item, tal qual escrito no iFood","Alfanumérico, 'não especificado' para vazio"
+info,Informações específicas ou restritivas,"Alfanumérico, 'não especificado' para vazio"
+rend,Número de pessoas servidas/ rendimento,"Numérico, '0' para não especificado"
+peso,Peso do item,"Alfanumérico, 'não especificado' para vazio"
